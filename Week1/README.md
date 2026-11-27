@@ -7,3 +7,8 @@ It's either:
 Today is Friday
 
 
+An example where a variable is used as a counter (h
+```
+for c in range(0,10):
+print(c)
+```
